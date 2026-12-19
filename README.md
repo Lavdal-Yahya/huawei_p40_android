@@ -18,6 +18,8 @@ Vier Phasen:
 
 ### Phase 1: Firmware und Hardware analysieren
 
+[Messwerte eines JNY-LX1 mit EMUI 12.0.0.295 (C432)](docs/JNY-LX1-C432-12.0.0.295.md).
+
 Untersuchen:
 - Bootloader und Fastboot
 - Partitionierung
